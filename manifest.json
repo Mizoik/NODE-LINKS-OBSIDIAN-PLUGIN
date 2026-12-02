@@ -1,0 +1,9 @@
+{
+  "id": "NODE_LINKS",
+  "name": "NODE-LINKS",
+  "version": "0.0.1",
+  "minAppVersion": "1.4.0",
+  "description": "Visualise automatically created directional links from slected user frontmatter properties inside native canvas via interactive anchor-wire node system.",
+  "author": "Mizoik",
+  "isDesktopOnly": false
+}
